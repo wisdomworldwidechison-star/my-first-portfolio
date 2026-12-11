@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CJ | DOM Manipulation</title>
+    <link rel="shortcut icon" href="logo 2.jpg" type="image/x-icon">
+   
+</head>
+<body>
+  <h1 id="mainHeading">MAIN HEADING FORM</h1>  
+  <button id="mainButton">fill the form</button>
+  <P id="mainPara"> WELCOME TO THE WORLD</P>
+<button id="paraButton">BORN TO WIN</button>
+<span id="mainSpan">NEVER GIVE UP</span>
+<button id="spanButton">FOCUS</button>
+<h2 id="chainRule">WE KEEP LEARNING EVERYDAY</h2>
+<button id="ruleButton">Documentation</button>
+<button><a href="projects.html" style="text-decoration: none;">← Go Back to Projects</a></button>
+
+   <script>
+        const mainHeading=document.getElementById("mainHeading"); 
+        const mainButton=document.getElementById("mainButton");
+        function changeMainHeading(){
+            mainHeading.textContent= "JAGAN WANTS TO KILL THIS BEAUTIFUL COUNTRY ";
+       }
+        mainButton.addEventListener("click", changeMainHeading);
+
+        const mainPara=document.getElementById("mainPara");
+        const paraButton=document.getElementById("paraButton");
+        function changeMainPara(){
+            mainPara.textContent= "EVIL WORLD";
+        }
+        paraButton.addEventListener("click", changeMainPara);
+
+        const mainSpan=document.getElementById("mainSpan");
+        const spanButton=document.getElementById("spanButton");
+        function changeMainSpan(){
+            mainSpan.textContent="D HUSTLE";
+        }
+        spanButton.addEventListener("click", changeMainSpan);
+
+       const chainRule=document.getElementById("chainRule"); 
+       const ruleButton=document.getElementById("ruleButton"); 
+       function changechainRule(){
+         chainRule.textContent="LIFE IS GAME";
+       }
+       ruleButton.addEventListener("click", chainRule); 
+
+    </script>
+</body>
+</html>
