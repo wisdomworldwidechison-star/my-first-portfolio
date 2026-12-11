@@ -1,4 +1,4 @@
-RICKY PORTFOLIO WEBSITE
+WISDOM WORLD PORTFOLIO WEBSITE
 
 Files:
 - index.html       Home page
